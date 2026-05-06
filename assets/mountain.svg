@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">远山红日</title>
+  <desc id="desc">红日、青山和水纹构成的简约国风插画。</desc>
+  <rect width="900" height="1125" fill="#efe4d2"/>
+  <circle cx="676" cy="246" r="112" fill="#b93a2f"/>
+  <path d="M0 677c135-145 230-190 315-135 58 38 99 48 151 19 60-34 112-96 179-66 61 27 109 109 255 20v610H0z" fill="#2f6155"/>
+  <path d="M0 764c143-103 253-130 349-81 84 43 157 53 229 10 94-56 185-57 322 26v406H0z" fill="#18221f" opacity=".9"/>
+  <path d="M120 904h660M150 956h600M205 1008h490" stroke="#efe4d2" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+  <path d="M92 120h186M92 168h126" stroke="#1f2522" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+  <rect x="720" y="72" width="78" height="78" fill="#b93a2f"/>
+  <path d="M743 114h32M759 98v32" stroke="#fff7eb" stroke-width="8" stroke-linecap="round"/>
+</svg>

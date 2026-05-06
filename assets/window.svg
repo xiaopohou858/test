@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">窗棂竹影</title>
+  <desc id="desc">中式窗棂、竹影与朱红印章构成的静态图片。</desc>
+  <rect width="900" height="1125" fill="#efe4d2"/>
+  <rect x="126" y="122" width="648" height="772" fill="#f8f2e8" stroke="#1f2522" stroke-width="18"/>
+  <path d="M126 315h648M126 508h648M126 701h648M288 122v772M450 122v772M612 122v772" stroke="#1f2522" stroke-width="12"/>
+  <path d="M250 912c53-190 70-404 51-642M394 912c33-198 48-373 28-525M552 912c75-222 101-421 78-598" stroke="#2f6155" stroke-width="16" stroke-linecap="round" opacity=".82"/>
+  <path d="M286 430l-88-64M299 548l-106 38M422 502l-72-80M436 650l-102 34M626 420l92-74M616 612l110 28" stroke="#2f6155" stroke-width="13" stroke-linecap="round" opacity=".82"/>
+  <rect x="632" y="786" width="86" height="86" fill="#b93a2f"/>
+  <path d="M655 829h40M675 807v44" stroke="#fff7eb" stroke-width="8" stroke-linecap="round"/>
+  <path d="M120 980h660" stroke="#1f2522" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+</svg>
